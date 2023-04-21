@@ -9,3 +9,6 @@ sequenceDiagram
   Load Balancer ->> Load Balancer: Timeout;
   Load Balancer ->> Frontend: 504 Gateway Timeout;
 ```
+
+### References
++ [Application Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html)
