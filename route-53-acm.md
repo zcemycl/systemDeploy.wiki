@@ -1,4 +1,4 @@
-- `aws_route53_zone` is hosted zone in route53. 
+- `aws_route53_zone` is hosted zone in route53. Automatically generate SOA and NS. 
 - `aws_route53_record` is records in route53. 
 
 ## How to redirect www to non-www?
