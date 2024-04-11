@@ -15,3 +15,6 @@
 + [Create aws diagrams or cloud diagrams](https://lucid.app)
 + https://stackoverflow.com/questions/54269578/terraform-run-plan-without-aws-credentials
 
+## Estimate
++ https://calculator.aws/#/
+
