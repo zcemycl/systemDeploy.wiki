@@ -6,6 +6,7 @@
 ## Networking
 + [504 Gateway Timeout](https://github.com/zcemycl/systemDeploy/wiki/504-Gateway-Timeout)
 + [How to redirect www to non-www but certified](https://github.com/zcemycl/systemDeploy/wiki/route-53-acm)
++ [How to give next js app build to the client](https://stackoverflow.com/questions/69773190/how-to-give-next-js-app-build-to-the-client)
 
 ## Securities
 + [Clamav](clamav)
