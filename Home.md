@@ -15,6 +15,7 @@
 + [Cronjob](https://github.com/zcemycl/systemDeploy/wiki/Cronjob)
 + [Create aws diagrams or cloud diagrams](https://lucid.app)
 + https://stackoverflow.com/questions/54269578/terraform-run-plan-without-aws-credentials
++ https://borstch.com/blog/development/best-practices-for-data-fetching-in-nextjs-14
 
 ## Estimate
 + https://calculator.aws/#/
