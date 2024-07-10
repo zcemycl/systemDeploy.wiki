@@ -13,9 +13,13 @@
 
 ## Others
 + [Cronjob](https://github.com/zcemycl/systemDeploy/wiki/Cronjob)
++ [Reboot Service](https://phoenixnap.com/kb/crontab-reboot)
++ [EC2 userdata debug](https://stackoverflow.com/questions/62524748/aws-ec2-user-data-script-isnt-working-as-expected)
 + [Create aws diagrams or cloud diagrams](https://lucid.app)
 + https://stackoverflow.com/questions/54269578/terraform-run-plan-without-aws-credentials
 + https://borstch.com/blog/development/best-practices-for-data-fetching-in-nextjs-14
++ [OpenVPN Server Reset](https://openvpn.net/as-docs/reset-admin-access.html#common-openvpn-account-problems)
++ [Setup OpenVPN Server](https://zacs-tech.com/how-to-install-openvpn-access-server-on-ubuntu-22-04/)
 
 ## Estimate
 + https://calculator.aws/#/
