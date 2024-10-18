@@ -1,6 +1,8 @@
 ## Background
 Instance type of aws rds database can be changed, but the storage can only be increased not decreased. Therefore, we need to copy data from old database to new database.
 
+## Instructions
+
 1. Create snapshot from old database.
 2. Use replace in terraform to create new database with smaller storage. 
 3. Create an instance server from old database snapshot for data migration.
