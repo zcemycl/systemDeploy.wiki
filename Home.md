@@ -12,7 +12,7 @@
 + [Clamav](clamav)
 
 ## Database
-+ 
++ [Database Copy to save Cost](https://github.com/zcemycl/systemDeploy/wiki/Database-copy-to-save-cost)
 
 ## Others
 + [Cronjob](https://github.com/zcemycl/systemDeploy/wiki/Cronjob)
